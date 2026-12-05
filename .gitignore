@@ -1,0 +1,5 @@
+# C++ executable files
+*.exe
+
+# Temporary VS Code files
+tempCodeRunnerFile.cpp
