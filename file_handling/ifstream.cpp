@@ -3,18 +3,7 @@
 using namespace std;
 
 int main(){
-    ifstream obj;
-obj.open("ofstream.txt");    
+ifstream in("ifstream.txt");//write operation
 string word;
-    obj>>word;
-    while (obj>>word)
-    {
-        cout<<word<<endl;
-    }
-    if (!obj.is_open())
-{
-    cout << "File not found!";
-}
-    obj.close();
-    return 0;
-}
+getline(in , word);
+cout<<word;}
